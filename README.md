@@ -4,7 +4,7 @@
 
 A one-line entry spoken by the Christmas tree itself on Christmas morning — tired, unwatered, and climbed by the cat.
 
-> I've held your crooked star since Dec 1, gone unwatered, and hosted the cat nightly—so forgive me if 6 a.m. paper-ripping isn't the magic you promised.
+> Since Dec 1: 200 blinking lights, a crooked star, the cat as tenant, presents to my trunk, watered twice—forgive the needles in the kids' 6 a.m. paper-ripping blizzard.
 
 ## Run
 
